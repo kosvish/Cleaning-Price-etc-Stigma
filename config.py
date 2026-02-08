@@ -1,6 +1,6 @@
 # config.py
 
-TOKEN = "8336892245:AAG08DgIBtH7S0g3bYfqbxT2eWwTUwMes_o"
+TOKEN = "8505711722:AAGm43Ti2XzS34ExkgGx9tcRLSg0B6PLniw"
 
 # === ЦЕНЫ УБОРКИ (Р/м2) ===
 RATES = {
